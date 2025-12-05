@@ -1,0 +1,55 @@
+{
+  "puzzles": [
+    {
+      "id": "sample_001",
+      "words": ["SALMON", "TROUT", "BASS", "PERCH", "RED", "BLUE", "GREEN", "YELLOW", "APPLE", "BANANA", "ORANGE", "GRAPE", "PIANO", "GUITAR", "DRUMS", "VIOLIN"],
+      "categories": [
+        {"label": "FRESHWATER FISH", "words": ["SALMON", "TROUT", "BASS", "PERCH"], "difficulty": 1},
+        {"label": "PRIMARY/BASIC COLORS", "words": ["RED", "BLUE", "GREEN", "YELLOW"], "difficulty": 1},
+        {"label": "FRUITS", "words": ["APPLE", "BANANA", "ORANGE", "GRAPE"], "difficulty": 2},
+        {"label": "MUSICAL INSTRUMENTS", "words": ["PIANO", "GUITAR", "DRUMS", "VIOLIN"], "difficulty": 2}
+      ]
+    },
+    {
+      "id": "sample_002",
+      "words": ["PYTHON", "JAVA", "RUST", "GOLANG", "MARS", "VENUS", "SATURN", "JUPITER", "FORD", "TOYOTA", "HONDA", "BMW", "NIKE", "ADIDAS", "PUMA", "REEBOK"],
+      "categories": [
+        {"label": "PROGRAMMING LANGUAGES", "words": ["PYTHON", "JAVA", "RUST", "GOLANG"], "difficulty": 2},
+        {"label": "PLANETS", "words": ["MARS", "VENUS", "SATURN", "JUPITER"], "difficulty": 1},
+        {"label": "CAR MANUFACTURERS", "words": ["FORD", "TOYOTA", "HONDA", "BMW"], "difficulty": 2},
+        {"label": "ATHLETIC SHOE BRANDS", "words": ["NIKE", "ADIDAS", "PUMA", "REEBOK"], "difficulty": 2}
+      ]
+    },
+    {
+      "id": "sample_003",
+      "words": ["COFFEE", "TEA", "ESPRESSO", "LATTE", "HAMMER", "SCREWDRIVER", "WRENCH", "SAW", "EAGLE", "HAWK", "FALCON", "OWL", "MONDAY", "FRIDAY", "SUNDAY", "WEDNESDAY"],
+      "categories": [
+        {"label": "CAFFEINATED BEVERAGES", "words": ["COFFEE", "TEA", "ESPRESSO", "LATTE"], "difficulty": 3},
+        {"label": "HAND TOOLS", "words": ["HAMMER", "SCREWDRIVER", "WRENCH", "SAW"], "difficulty": 1},
+        {"label": "BIRDS OF PREY", "words": ["EAGLE", "HAWK", "FALCON", "OWL"], "difficulty": 2},
+        {"label": "DAYS OF THE WEEK", "words": ["MONDAY", "FRIDAY", "SUNDAY", "WEDNESDAY"], "difficulty": 1}
+      ]
+    },
+    {
+      "id": "sample_004",
+      "words": ["KING", "QUEEN", "ROOK", "KNIGHT", "SPADE", "HEART", "DIAMOND", "CLUB", "SPRING", "SUMMER", "FALL", "WINTER", "NORTH", "SOUTH", "EAST", "WEST"],
+      "categories": [
+        {"label": "CHESS PIECES", "words": ["KING", "QUEEN", "ROOK", "KNIGHT"], "difficulty": 2},
+        {"label": "CARD SUITS", "words": ["SPADE", "HEART", "DIAMOND", "CLUB"], "difficulty": 2},
+        {"label": "SEASONS", "words": ["SPRING", "SUMMER", "FALL", "WINTER"], "difficulty": 1},
+        {"label": "CARDINAL DIRECTIONS", "words": ["NORTH", "SOUTH", "EAST", "WEST"], "difficulty": 1}
+      ]
+    },
+    {
+      "id": "sample_005",
+      "words": ["ROCK", "PAPER", "SCISSORS", "LIZARD", "MERCURY", "SILVER", "GOLD", "PLATINUM", "SWIFT", "SPARROW", "ROBIN", "FINCH", "BREAK", "FIX", "MAKE", "TAKE"],
+      "categories": [
+        {"label": "ROCK PAPER SCISSORS LIZARD SPOCK", "words": ["ROCK", "PAPER", "SCISSORS", "LIZARD"], "difficulty": 3},
+        {"label": "PRECIOUS METALS", "words": ["MERCURY", "SILVER", "GOLD", "PLATINUM"], "difficulty": 2},
+        {"label": "SMALL SONGBIRDS", "words": ["SWIFT", "SPARROW", "ROBIN", "FINCH"], "difficulty": 2},
+        {"label": "___FAST", "words": ["BREAK", "FIX", "MAKE", "TAKE"], "difficulty": 4}
+      ]
+    }
+  ]
+}
+

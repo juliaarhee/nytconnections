@@ -1,0 +1,10 @@
+# NYT Connections RL Project
+# Core dependencies
+numpy>=1.21.0
+sentence-transformers>=2.2.0
+scikit-learn>=1.0.0
+tqdm>=4.62.0
+
+# Optional: for policy gradient stretch goal
+# torch>=1.10.0
+
